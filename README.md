@@ -2,7 +2,7 @@
 
 By Md Esrafil Hossen — Cybersecurity Professional, Founder & CEO, Synvora IT
 
-![Advanced Metasploit Framework Cyber Security Notes](../assets/metasploit-banner.png)
+![Advanced Metasploit Framework Cyber Security Notes](assets/metasploit-banner.png)
 
 I work in the Metasploit Framework every time I test a network. These are my working notes, gathered from the best professional research I could find: the official Metasploit documentation at docs.metasploit.com, Metasploit Unleashed by OffSec, HackTricks, the EC-Council Metasploit cheat sheet, Compass Security's Hacking Tools Cheat Sheet, and professional pentest write-ups. Only test systems you own or have written permission to test. Every technique here is written for a legal practice target: Hack The Box machines (Blue, Lame, Legacy), TryHackMe rooms (Metasploit: Introduction, Metasploit: Exploitation, Metasploit: Meterpreter, Blue), and Metasploitable 2 and 3 in my own lab. Lab addresses in this file (10.10.10.0/24, 10.10.14.0/24, 192.168.1.0/24) are examples from those labs — replace them with your own lab addresses.
 
